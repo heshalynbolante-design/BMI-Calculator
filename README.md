@@ -32,11 +32,10 @@ To build a responsive, user-friendly mobile utility app that applies core Androi
 ---
 
 ## 📸 Screenshots
-> *Tip: Upload screenshots of your app to a folder (e.g., `/screenshots`) in your repository and update the links below.*
 
 | Input Screen | Result Screen |
-| :---: | :---: |
-| ![Input Screen](screenshots/input_screen.png) | ![Result Screen](screenshots/result_screen.png) |
+|---|---|
+| ![Input Screen](Screenshot%202026-12-23%20091710.png) | ![Result Screen](Screenshot%202026-12-23%20091829.png) |
 
 ---
 
