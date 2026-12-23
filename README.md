@@ -24,7 +24,7 @@ To build a responsive, user-friendly mobile utility app that applies core Androi
 
 ## 🛠️ Tech Stack & Tools
 * **IDE:** Android Studio
-* **Language:** Java / Kotlin *(Keep whichever one you used)*
+* **Language:** Java 
 * **UI / Layout:** XML, Material Design Components (`ConstraintLayout` / `LinearLayout`)
 * **Testing:** Android Virtual Device (AVD) Emulator / Physical Android Device
 * **Version Control:** Git & GitHub
